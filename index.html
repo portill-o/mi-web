@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Gustos y Disgustos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .section {
+            margin-top: 30px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            background: #3498db;
+            color: white;
+            margin: 8px auto;
+            padding: 10px;
+            width: 400px;
+            border-radius: 5px;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.3s;
+        }
+        li img {
+            width: 100px;
+            height: 100px;
+            border-radius: 5px;
+        }
+        li:hover {
+            background: #2980b9;
+        }
+        .dislikes li {
+            background: #e74c3c;
+        }
+        .dislikes li:hover {
+            background: #c0392b;
+        }
+        a {
+            display: inline-block;
+            margin-top: 30px;
+            text-decoration: none;
+            color: white;
+            background-color: #27ae60;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+        a:hover {
+            background-color: #1e8449;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mis Gustos y Disgustos</h1>
+
+    <div class="section likes">
+        <h2>✅ Me gusta</h2>
+        <ul>
+            <li><img src="img/programar.png" alt=""> Programar</li>
+            <li><img src="img/musica.png" alt=""> Escuchar música</li>
+            <li><img src="img/peliculas.png" alt=""> Ver películas</li>
+            <li><img src="img/jugar.png" alt=""> Jugar Videojuegos</li>
+            <li><img src="img/aprender.png" alt=""> Aprender cosas nuevas</li>
+        </ul>
+    </div>
+
+    <div class="section dislikes">
+        <h2>❌ No me gusta</h2>
+        <ul>
+            <li><img src="img/levantarse.jpg" alt=""> Levantarse muy temprano</li>
+            <li><img src="img/fila.png" alt=""> Hacer fila</li>
+            <li><img src="img/calor.png" alt=""> Clima muy caliente</li>
+            <li><img src="img/picante.png" alt=""> Comida demasiado picante</li>
+            <li><img src="img/trafico.png" alt=""> Tráfico</li>
+        </ul>
+    </div>
+
+    <a href="../index.html">⬅ Volver al menú principal</a>
+</body>
+</html>
